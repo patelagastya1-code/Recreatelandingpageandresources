@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://patelagastya1-code.github.io/FocusED/sitemap.xml
